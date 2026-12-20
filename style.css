@@ -14,3 +14,12 @@ body {
         font-family:"Plus Jakarta Sans";
         font-weight: bolder;
 }
+
+.accroche {
+        padding: 10px;
+        text-align: center;
+        color: #29abe2;
+        font-size: 20px;
+        font-family: "Plus Jakarta Sans";
+        
+}
